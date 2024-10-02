@@ -85,6 +85,7 @@ Exteriores:
 1. Árbol pequeño
 1. Árbol Seco
 1. Entrada
+
 Pista de aterrizaje:
 * Grayboxing 
 * Props:
