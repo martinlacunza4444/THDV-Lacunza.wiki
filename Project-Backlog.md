@@ -24,7 +24,7 @@ Movimiento:
 > Avión estrellado
 > Rocas
 > Cueva
-### Grayboxing Level 1
+### Grayboxing Level 1 (Bunker)
 * Enemigos
 * Props: 
 > Cama doble
@@ -38,7 +38,7 @@ Movimiento:
 > Mesa VIP
 > Sillas
 > Mesa de bunker
-### Grayboxing Level 2
+### Grayboxing Level 2 (Fábrica)
 Layer 1:
 * Enemigos
 Layer 2:
@@ -59,7 +59,7 @@ Layer 3:
 > Mesita larga
 > Armario
 > Sillas
-### Grayboxing Level 3
+### Grayboxing Level 3 (Bosque)
 Laberinto:
 * Enemigos
 * Props:
@@ -71,7 +71,7 @@ Corazón del bosque:
 * Enemigos
 * Zona parkour
 * Zona ritmo
-### Grayboxing Level 4
+### Grayboxing Level 4 (Hangar)
 Exteriores:
 * Enemigos
 * Props:
