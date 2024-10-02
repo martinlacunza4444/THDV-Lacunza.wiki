@@ -62,8 +62,9 @@ Layer 3:
 1. Mesita larga
 1. Armario
 1. Sillas
-### Grayboxing Level 3 (Bosque)
+### Level 3 (Bosque)
 Laberinto:
+* Grayboxing 
 * Enemigos
 * Props:
 1. Árbol Grande
@@ -74,8 +75,9 @@ Corazón del bosque:
 * Enemigos
 * Zona parkour
 * Zona ritmo
-### Grayboxing Level 4 (Hangar)
+### Level 4 (Hangar)
 Exteriores:
+* Grayboxing 
 * Enemigos
 * Props:
 1. Árbol Grande
@@ -84,6 +86,7 @@ Exteriores:
 1. Árbol Seco
 1. Entrada
 Pista de aterrizaje:
+* Grayboxing 
 * Props:
 1. Avión Biplano
 1. Hangares
