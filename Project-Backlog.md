@@ -22,9 +22,9 @@ Movimiento:
 * Enemigos
 * Parte del avión (Coleccionable)
 * Props:
-*  Avión estrellado
-*  Rocas
-*  Cueva
+1. Avión estrellado
+1. Rocas
+1. Cueva
 ### Level 1 (Bunker)
 * Grayboxing
 * Enemigos
@@ -46,29 +46,29 @@ Layer 1:
 Layer 2:
 Enemigos
 Props:
- * Mesa de oficina
- * Maquina de escribir
- * Lampara de techo
- * Mesita larga
- * Armario
- * Sillas
+1. Mesa de oficina
+1. Maquina de escribir
+1. Lampara de techo
+1. Mesita larga
+1. Armario
+1. Sillas
 Layer 3:
 * Enemigos
 * Props:
- * Mesa de oficina
- * Maquina de escribir
- * Lampara de techo
- * Mesita larga
- * Armario
- * Sillas
+1. Mesa de oficina
+1. Maquina de escribir
+1. Lampara de techo
+1. Mesita larga
+1. Armario
+1. Sillas
 ### Grayboxing Level 3 (Bosque)
 Laberinto:
 * Enemigos
 * Props:
- * Árbol Grande
- * Árbol Mediano
- * Árbol pequeño
- * Árbol Seco
+1. Árbol Grande
+1. Árbol Mediano
+1. Árbol pequeño
+1. Árbol Seco
 Corazón del bosque:
 * Enemigos
 * Zona parkour
@@ -77,15 +77,15 @@ Corazón del bosque:
 Exteriores:
 * Enemigos
 * Props:
- * Árbol Grande
- * Árbol Mediano
- * Árbol pequeño
- * Árbol Seco
- * Entrada
+1. Árbol Grande
+1. Árbol Mediano
+1. Árbol pequeño
+1. Árbol Seco
+1. Entrada
 Pista de aterrizaje:
 * Props:
- * Avión Biplano
- * Hangares
+1. Avión Biplano
+1. Hangares
 
 
 
