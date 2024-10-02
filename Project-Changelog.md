@@ -15,11 +15,11 @@ Movimiento:
 * Posee hp 
 * Pathfinding hacia el jugador
 ### Partes del avión (Coleccionable)
-* Solo hay 1 xd
+* Implementado placeholder
 ## Levels
 ### Level 0 (Tutorial)
 * Grayboxing
-* Enemigos
+* Posicionamiento de Enemigos
 * Parte del avión (Coleccionable)
 * Props:
 1. Avión estrellado
@@ -27,7 +27,7 @@ Movimiento:
 1. Cueva
 ### Level 1 (Bunker)
 * Grayboxing
-* Enemigos
+* Posicionamiento de Enemigos
 * Props: 
 1. Cama doble
 1. Mesita cajones abiertos
@@ -42,9 +42,9 @@ Movimiento:
 1. Mesa de bunker
 ### Level 2 (Fábrica)
 Layer 1:
-* Enemigos
+* Posicionamiento de Enemigos
 Layer 2:
-Enemigos
+* Posicionamiento de Enemigos
 Props:
 1. Mesa de oficina
 1. Maquina de escribir
@@ -54,7 +54,7 @@ Props:
 1. Sillas
 
 Layer 3:
-* Enemigos
+* Posicionamiento de Enemigos
 * Props:
 1. Mesa de oficina
 1. Maquina de escribir
@@ -65,20 +65,21 @@ Layer 3:
 ### Level 3 (Bosque)
 Laberinto:
 * Grayboxing 
-* Enemigos
+* Posicionamiento de Enemigos
 * Props:
 1. Árbol Grande
 1. Árbol Mediano
 1. Árbol pequeño
 1. Árbol Seco
+
 Corazón del bosque:
-* Enemigos
+* Posicionamiento de Enemigos
 * Zona parkour
 * Zona ritmo
 ### Level 4 (Hangar)
 Exteriores:
 * Grayboxing 
-* Enemigos
+* Posicionamiento de Enemigos
 * Props:
 1. Árbol Grande
 1. Árbol Mediano
