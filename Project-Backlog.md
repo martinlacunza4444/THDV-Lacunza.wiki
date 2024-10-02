@@ -22,23 +22,23 @@ Movimiento:
 * Enemigos
 * Parte del avión (Coleccionable)
 * Props:
- * Avión estrellado
- * Rocas
- * Cueva
+ **  Avión estrellado
+ **  Rocas
+ **  Cueva
 ### Level 1 (Bunker)
 * Grayboxing
 * Enemigos
 * Props: 
- * Cama doble
- * Mesita cajones abiertos
- * Mesita cajones cerrados
- * Mesita larga
- * Termo
- * Tangue de gas
- * Lampara de techo
- * Armario
- * Mesa VIP
- * Sillas
+ **  Cama doble
+ **  Mesita cajones abiertos
+ **  Mesita cajones cerrados
+ **  Mesita larga
+ **  Termo
+ **  Tangue de gas
+ **  Lampara de techo
+ **  Armario
+ **  Mesa VIP
+ **  Sillas
  * Mesa de bunker
 ### Level 2 (Fábrica)
 Layer 1:
