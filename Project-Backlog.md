@@ -80,11 +80,11 @@ Corazón del bosque:
 Exteriores:
 * Enemigos
 * Props:
-* Árbol Grande
-* Árbol Mediano
-* Árbol pequeño
-* Árbol Seco
-* Entrada
+**  Árbol Grande
+**  Árbol Mediano
+* * Árbol pequeño
+* * Árbol Seco
+* * Entrada
 Pista de aterrizaje:
 * Props:
 * Avión Biplano
