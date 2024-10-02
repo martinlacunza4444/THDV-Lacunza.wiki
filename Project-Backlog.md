@@ -17,14 +17,16 @@ Movimiento:
 ### Partes del avión (Coleccionable)
 * Solo hay 1 xd
 ## Levels
-### Grayboxing Level 0 (Tutorial)
+### Level 0 (Tutorial)
+* Grayboxing
 * Enemigos
 * Parte del avión (Coleccionable)
 * Props:
 > Avión estrellado
 > Rocas
 > Cueva
-### Grayboxing Level 1 (Bunker)
+### Level 1 (Bunker)
+* Grayboxing
 * Enemigos
 * Props: 
 > Cama doble
@@ -38,35 +40,38 @@ Movimiento:
 > Mesa VIP
 > Sillas
 > Mesa de bunker
-### Grayboxing Level 2 (Fábrica)
+### Level 2 (Fábrica)
+Exterior:
+* Grayboxing
+* Props:
 Layer 1:
 * Enemigos
 Layer 2:
-* Enemigos
-* Props:
-> Mesa de oficina
-> Maquina de escribir
-> Lampara de techo
-> Mesita larga
-> Armario
-> Sillas
+Enemigos
+Props:
+* Mesa de oficina
+* Maquina de escribir
+* Lampara de techo
+* Mesita larga
+* Armario
+* Sillas
 Layer 3:
-* Enemigos
-* Props:
-> Mesa de oficina
-> Maquina de escribir
-> Lampara de techo
-> Mesita larga
-> Armario
-> Sillas
+Enemigos
+Props:
+* Mesa de oficina
+* Maquina de escribir
+* Lampara de techo
+* Mesita larga
+* Armario
+* Sillas
 ### Grayboxing Level 3 (Bosque)
 Laberinto:
 * Enemigos
 * Props:
-> Árbol Grande
-> Árbol Mediano
-> Árbol pequeño
-> Árbol Seco
+* Árbol Grande
+* Árbol Mediano
+* Árbol pequeño
+* Árbol Seco
 Corazón del bosque:
 * Enemigos
 * Zona parkour
@@ -75,15 +80,15 @@ Corazón del bosque:
 Exteriores:
 * Enemigos
 * Props:
-> Árbol Grande
-> Árbol Mediano
-> Árbol pequeño
-> Árbol Seco
-> Entrada
+* Árbol Grande
+* Árbol Mediano
+* Árbol pequeño
+* Árbol Seco
+* Entrada
 Pista de aterrizaje:
 * Props:
-> Avión Biplano
-> Hangares
+* Avión Biplano
+* Hangares
 
 
 
