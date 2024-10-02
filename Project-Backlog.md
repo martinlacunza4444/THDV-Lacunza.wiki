@@ -52,6 +52,7 @@ Props:
 1. Mesita larga
 1. Armario
 1. Sillas
+
 Layer 3:
 * Enemigos
 * Props:
