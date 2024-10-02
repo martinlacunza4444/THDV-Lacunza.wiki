@@ -22,56 +22,53 @@ Movimiento:
 * Enemigos
 * Parte del avión (Coleccionable)
 * Props:
-> Avión estrellado
-> Rocas
-> Cueva
+* * Avión estrellado
+* * Rocas
+* * Cueva
 ### Level 1 (Bunker)
 * Grayboxing
 * Enemigos
 * Props: 
-> Cama doble
-> Mesita cajones abiertos
-> Mesita cajones cerrados
-> Mesita larga
-> Termo
-> Tangue de gas
-> Lampara de techo
-> Armario
-> Mesa VIP
-> Sillas
-> Mesa de bunker
+* * Cama doble
+* * Mesita cajones abiertos
+* * Mesita cajones cerrados
+* * Mesita larga
+* * Termo
+* * Tangue de gas
+* * Lampara de techo
+* * Armario
+* * Mesa VIP
+* * Sillas
+* * Mesa de bunker
 ### Level 2 (Fábrica)
-Exterior:
-* Grayboxing
-* Props:
 Layer 1:
 * Enemigos
 Layer 2:
 Enemigos
 Props:
-* Mesa de oficina
-* Maquina de escribir
-* Lampara de techo
-* Mesita larga
-* Armario
-* Sillas
+* * Mesa de oficina
+* * Maquina de escribir
+* * Lampara de techo
+* * Mesita larga
+* * Armario
+* * Sillas
 Layer 3:
-Enemigos
-Props:
-* Mesa de oficina
-* Maquina de escribir
-* Lampara de techo
-* Mesita larga
-* Armario
-* Sillas
+* Enemigos
+* Props:
+* * Mesa de oficina
+* * Maquina de escribir
+* * Lampara de techo
+* * Mesita larga
+* * Armario
+* * Sillas
 ### Grayboxing Level 3 (Bosque)
 Laberinto:
 * Enemigos
 * Props:
-* Árbol Grande
-* Árbol Mediano
-* Árbol pequeño
-* Árbol Seco
+* * Árbol Grande
+* * Árbol Mediano
+* * Árbol pequeño
+* * Árbol Seco
 Corazón del bosque:
 * Enemigos
 * Zona parkour
@@ -80,15 +77,15 @@ Corazón del bosque:
 Exteriores:
 * Enemigos
 * Props:
-**  Árbol Grande
-**  Árbol Mediano
+* * Árbol Grande
+* * Árbol Mediano
 * * Árbol pequeño
 * * Árbol Seco
 * * Entrada
 Pista de aterrizaje:
 * Props:
-* Avión Biplano
-* Hangares
+* * Avión Biplano
+* * Hangares
 
 
 
