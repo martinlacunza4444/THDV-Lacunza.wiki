@@ -1,3 +1,30 @@
+# Versión 0.1.5
+## Features
+### Sistema de munición
+* Se agregó la posibilidad de utilizar munición en las armas
+* Se agregó la capacidad de recoger paquetes de munición para recargar el arma
+### Visión especial
+* Se agregó la mecánica de poder atravesar algunas paredes con una visión especial
+## UI
+* Se agregó menú de pausa
+* Se agregó que la munición figure en la UI
+
+# Versión 0.1.4
+## Features
+### Puzzles
+* Se agregó un puzzle para el bunker
+* Se agregó un puzzle para el bosque
+* Se agregó un puzzle para la fábrica
+# Versión 0.1.3
+## Features
+### Arma
+* Se agregó un Sistema de munición
+* Se agregó la capacidad de recargar 
+# Versión 0.1.2
+## Features
+### Arma
+* Se cambió el sistema del arma y ahora tiene daño
+
 # Versión 0.1.1
 ## Features
 ### Sistema de vida
