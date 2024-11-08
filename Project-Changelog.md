@@ -1,3 +1,7 @@
+# Versión 0.1.6
+## UI
+* Se agregó un Main Menu
+* Se agregaron HUD para todos los objetos y enemigos pertinentes
 # Versión 0.1.5
 ## Features
 ### Sistema de munición
