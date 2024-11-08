@@ -6,7 +6,8 @@
 * Se agregó el enemigo "Bunker Boss"
 * Se agregó el enemigo "Forest Boss"
 ## UI
-### HUD
+* Se agregó una pantalla de controles para el main menu
+## HUD
 * Se agregó HUD para los puzzles del bunker
 * Se agregó HUD para los puzzles del bosque
 * Se agregó HUD para los puzzles de la fábrica
