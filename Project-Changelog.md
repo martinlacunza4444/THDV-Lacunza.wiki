@@ -1,3 +1,15 @@
+# Versión 0.1.9
+## Features
+### Enemigos
+* Se agregó el enemigo "Dog"
+* Se agregó el enemigo "Zombie"
+* Se agregó el enemigo "Bunker Boss"
+* Se agregó el enemigo "Forest Boss"
+## UI
+### HUD
+* Se agregó HUD para los puzzles del bunker
+* Se agregó HUD para los puzzles del bosque
+* Se agregó HUD para los puzzles de la fábrica
 # Versión 0.1.8
 ## Wincon
 * Se agregó la posibilidad de ganar el juego al tener todas las piezas e interactuar con el avión
