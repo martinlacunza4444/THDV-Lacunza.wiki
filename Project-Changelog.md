@@ -1,3 +1,11 @@
+# Versión 0.1.7
+## Features
+### Armas
+* Se agregó un sistema para recoger y soltar armas
+* Se agregó una escopeta como nueva arma
+* Se agregó una pistola como nueva arma
+* Se agregó una metralleta como nueva arma
+* Se agregó una metralleta ligera como nueva arma
 # Versión 0.1.6
 ## UI
 * Se agregó un Main Menu
