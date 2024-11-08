@@ -1,3 +1,9 @@
+# Versión 0.2.0
+## Game Balance
+* Se modificaron los daños de las armas
+* Se modificó el daño de las trampas
+* Se modificó la velocidad de movimiento de los "Zombies"
+
 # Versión 0.1.9
 ## Features
 ### Enemigos
