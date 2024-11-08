@@ -1,3 +1,6 @@
+# Versión 0.1.8
+## Wincon
+* Se agregó la posibilidad de ganar el juego al tener todas las piezas e interactuar con el avión
 # Versión 0.1.7
 ## Features
 ### Armas
