@@ -1,3 +1,9 @@
+# Versión 0.1.1
+## Features
+### Sistema de vida
+* Se agregó una sistema de vida para el player
+* Se agregaron botiquines para curar al player 
+
 # Versión 0.1.0
 ## Features
 ### Jugador
@@ -92,7 +98,3 @@ Pista de aterrizaje:
 * Props:
 1. Avión Biplano
 1. Hangares
-
-
-
-
