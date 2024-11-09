@@ -158,3 +158,4 @@ Se agregó la Pista de aterrizaje:
 1. Se agregó Avión Biplano
 1. Se agregaron Hangares
 ## HUD
+* Se agregó que las partes del avión figuren en la pantalla
