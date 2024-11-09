@@ -14,11 +14,8 @@
 * Se agregó el enemigo "Bunker Boss"
 * Se agregó el enemigo "Forest Boss"
 ## UI
-* Se agregó una pantalla de controles para el main menu
-## HUD
-* Se agregó HUD para los puzzles del bunker
-* Se agregó HUD para los puzzles del bosque
-* Se agregó HUD para los puzzles de la fábrica
+* Se agregó un botón de controles en el main menu
+* Se agregó una pantalla que muestra los controles y tiene botón para volver al main menu
 # Versión 0.1.8
 ## Wincon
 * Se agregó la posibilidad de ganar el juego al tener todas las piezas e interactuar con el avión
@@ -32,9 +29,7 @@
 * Se agregó una metralleta ligera como nueva arma
 # Versión 0.1.6
 ## UI
-* Se agregó un Main Menu
-## HUD
-* Se agregaron HUD para todos los objetos y enemigos pertinentes
+* Se agregó un Main Menu con botones de salir y jugar
 # Versión 0.1.5
 ## Features
 ### Sistema de munición
@@ -44,7 +39,8 @@
 * Se agregó la mecánica de poder atravesar algunas paredes con una visión especial
 ## UI
 * Se agregó menú de pausa
-* Se agregó que la munición figure en la UI
+## HUD
+* Se agregó que la munición figure en la pantalla
 
 # Versión 0.1.4
 ## Features
@@ -122,7 +118,7 @@ Se agregaron Props:
 1. Se agregó Armario
 1. Se agregaron Sillas
 
-Layer 3:
+Se agregó Layer 3:
 * Se agregó el Posicionamiento de Enemigos
 * Se agregaron Props:
 1. Se agregó Mesa de oficina
@@ -161,3 +157,4 @@ Se agregó la Pista de aterrizaje:
 * Se agregaron Props:
 1. Se agregó Avión Biplano
 1. Se agregaron Hangares
+## HUD
