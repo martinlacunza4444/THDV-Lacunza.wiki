@@ -72,93 +72,92 @@
 ## Features
 ### Jugador
 Movimiento:
-* Salto 
-* Agacharse 
-* Esprintar
+* Se agregó el poder saltar 
+* Se agregó el poder agacharse 
+* Se agregó el poder esprintar
 ### Arma:
-* Dispara
-* Mata enemigos 
-* Balas infinitas
-* Posee textura de ak-47
+* Se agregó el poder disparar
+* Se agregó el poder matar enemigos 
+* Se agregó el tener balas infinitas
+* Se agregó textura de ak-47
 ### Enemigos 
-* Área de detección 
-* Posee hp 
-* Pathfinding hacia el jugador
+* Se agregó un área de detección 
+* Se agregó hp para el enemigo 
+* Se agregó un Pathfinding hacia el jugador
 ### Partes del avión (Coleccionable)
-* Implementado placeholder
+* Se agregó el coleccionable como objetivo principal
 ## Levels
-### Level 0 (Tutorial)
-* Grayboxing
-* Posicionamiento de Enemigos
-* Parte del avión (Coleccionable)
-* Props:
-1. Avión estrellado
-1. Rocas
-1. Cueva
-### Level 1 (Bunker)
-* Grayboxing
-* Posicionamiento de Enemigos
-* Props: 
-1. Cama doble
-1. Mesita cajones abiertos
-1. Mesita cajones cerrados
-1. Mesita larga
-1. Termo
-1. Tangue de gas
-1. Lampara de techo
-1. Armario
-1. Mesa VIP
-1. Sillas
-1. Mesa de bunker
-### Level 2 (Fábrica)
-Layer 1:
-* Posicionamiento de Enemigos
-Layer 2:
-* Posicionamiento de Enemigos
-Props:
-1. Mesa de oficina
-1. Maquina de escribir
-1. Lampara de techo
-1. Mesita larga
-1. Armario
-1. Sillas
+### Se agregó Level 0 (Tutorial)
+* Se agregó el Grayboxing
+* Se agregó el posicionamiento de Enemigos
+* Se agregaron Props:
+1. Se agregó Avión estrellado
+1. Se agregó Rocas
+1. Se agregó Cueva
+### Se agregó Level 1 (Bunker)
+* Se agregó el Grayboxing
+* Se agregó el posicionamiento de Enemigos
+* Se agregaron Props: 
+1. Se agregó Cama doble
+1. Se agregó Mesita cajones abiertos
+1. Se agregó Mesita cajones cerrados
+1. Se agregó Mesita larga
+1. Se agregó Termo
+1. Se agregó Tangue de gas
+1. Se agregó Lampara de techo
+1. Se agregó Armario
+1. Se agregó Mesa VIP
+1. Se agregó Sillas
+1. Se agregó Mesa de bunker
+### Se agregó Level 2 (Fábrica)
+Se agregó Layer 1:
+* Se agregó el Posicionamiento de Enemigos
+Se agregó Layer 2:
+* Se agregó el Posicionamiento de Enemigos
+Se agregaron Props:
+1. Se agregó Mesa de oficina
+1. Se agregó Maquina de escribir
+1. Se agregó Lampara de techo
+1. Se agregó Mesita larga
+1. Se agregó Armario
+1. Se agregaron Sillas
 
 Layer 3:
-* Posicionamiento de Enemigos
-* Props:
-1. Mesa de oficina
-1. Maquina de escribir
-1. Lampara de techo
-1. Mesita larga
-1. Armario
-1. Sillas
-### Level 3 (Bosque)
-Laberinto:
-* Grayboxing 
-* Posicionamiento de Enemigos
-* Props:
-1. Árbol Grande
-1. Árbol Mediano
-1. Árbol pequeño
-1. Árbol Seco
+* Se agregó el Posicionamiento de Enemigos
+* Se agregaron Props:
+1. Se agregó Mesa de oficina
+1. Se agregó Maquina de escribir
+1. Se agregó Lampara de techo
+1. Se agregó Mesita larga
+1. Se agregó Armario
+1. Se agregaron Sillas
+### Se agregó el Level 3 (Bosque)
+Se agregó el Laberinto:
+* Se agregó el Grayboxing 
+* Se agregó el Posicionamiento de Enemigos
+* Se agregaron Props:
+1. Se agregó Árbol Grande
+1. Se agregó Árbol Mediano
+1. Se agregó Árbol pequeño
+1. Se agregó Árbol Seco
 
-Corazón del bosque:
-* Posicionamiento de Enemigos
-* Zona parkour
-* Zona ritmo
-### Level 4 (Hangar)
-Exteriores:
-* Grayboxing 
-* Posicionamiento de Enemigos
-* Props:
-1. Árbol Grande
-1. Árbol Mediano
-1. Árbol pequeño
-1. Árbol Seco
-1. Entrada
+Se agregó el Corazón del bosque:
+* Se agregó el Posicionamiento de Enemigos
+* Se agregó Zona parkour
+* Se agregó Zona ritmo
+### Se agregó Level 4 (Hangar)
+Se agregaron Exteriores:
+* Se agregó el Grayboxing 
+* Se agregó el Posicionamiento de Enemigos
+* Se agregaron Props:
+1. Se agregó Árbol Grande
+1. Se agregó Árbol Mediano
+1. Se agregó Árbol pequeño
+1. Se agregó Árbol Seco
+1. Se agregó Entrada
 
-Pista de aterrizaje:
-* Grayboxing 
-* Props:
-1. Avión Biplano
-1. Hangares
+Se agregó la Pista de aterrizaje:
+* Se agregó el Grayboxing 
+* Se agregaron Props:
+1. Se agregó Avión Biplano
+1. Se agregaron Hangares
