@@ -1,4 +1,6 @@
 # Versión 0.2.0
+## Lanzado de versión final
+* Se creó una build y se lanzó el prototipo a Itch.Io
 ## Game Balance
 * Se modificaron los daños de las armas
 * Se modificó el daño de las trampas
@@ -31,6 +33,7 @@
 # Versión 0.1.6
 ## UI
 * Se agregó un Main Menu
+## HUD
 * Se agregaron HUD para todos los objetos y enemigos pertinentes
 # Versión 0.1.5
 ## Features
