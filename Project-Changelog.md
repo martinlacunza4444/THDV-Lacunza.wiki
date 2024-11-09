@@ -67,10 +67,11 @@
 # Versión 0.1.0
 ## Features
 ### Jugador
-Movimiento:
+* Se agregó el movimiento
 * Se agregó el poder saltar 
 * Se agregó el poder agacharse 
 * Se agregó el poder esprintar
+* Se agregó una cámara
 ### Arma:
 * Se agregó el poder disparar
 * Se agregó el poder matar enemigos 
